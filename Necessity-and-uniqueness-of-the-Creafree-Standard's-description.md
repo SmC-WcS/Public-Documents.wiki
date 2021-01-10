@@ -1,4 +1,3 @@
-# Necessity and uniqueness of the Creafree Standard's description
 ### 0. Introduction
 This note describes the system identifying all creations via a worldwide serial alphanumeric number registered on a non-fungible token.
 It intends to explain why the Universal Intellectual Property (IP) Standard will become the unique standard for intellectual property worldwide.
